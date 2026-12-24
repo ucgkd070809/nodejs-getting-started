@@ -1,0 +1,7 @@
+name: hello-node-private
+type: function
+runtime: node22
+entrypoint: handler.js
+hosting:
+  port: 8080
+  health: /
