@@ -1,1 +1,1 @@
-export default async (req) => ({ status: 200, headers: { 'content-type': 'application/json' }, body: JSON.stringify({ ok: true, hello: 'gregale', method: req?.method ?? null, path: req?.path ?? null }) });
+export async function handler(event) { return { statusCode: 200, headers: { 'content-type': 'application/json' }, body: JSON.stringify({ ok: true, hello: 'gregale', method: event?.method ?? null, path: event?.path ?? null }) }; }
